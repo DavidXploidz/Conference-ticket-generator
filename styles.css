@@ -1,0 +1,180 @@
+@font-face {
+    font-family: "Inconsolata", monospace;
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url('/assets/fonts/static/Inconsolata-Regular.ttf') format('truetype'),
+}
+
+@font-face {
+    font-family: "Inconsolata", monospace;
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+    src: url('assets/fonts/static/Inconsolata-Medium.ttf') format('truetype'),
+}
+
+@font-face {
+    font-family: "Inconsolata", monospace;
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url('assets/fonts/static/Inconsolata-Bold.ttf') format('truetype'),
+}
+
+@font-face {
+    font-family: "Inconsolata", monospace;
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+    src: url('assets/fonts/static/Inconsolata-ExtraBold.ttf') format('truetype'),
+}
+
+:root {
+    /* ## Colors */
+    --Neutral: hsl(0, 0%, 100%);
+    --Neutral-300: hsl(252, 6%, 83%);
+    --Neutral-500: hsl(245, 15%, 58%);
+    --Neutral-700: hsl(245, 19%, 35%);
+    --Neutral-900: hsl(248, 70%, 10%);
+    --Orange-500: hsl(7, 88%, 67%);
+    --Orange-700: hsl(7, 71%, 60%);
+    /* Gradient text */
+    --Gradient: hsl(7, 86%, 67%) to hsl(0, 0%, 100%);
+    /* Fonts */
+    --ff: "Inconsolata", monospace;
+    --transition: 0.3s ease-in-out;
+}
+
+/* apply a natural box layout model to all elements, but allowing components to change */
+html {
+    box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font: inherit;
+}
+
+body {
+    font-family: var(--ff);
+    min-height: 100vh;
+}
+
+img,
+picture,
+svg,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+textarea,
+button,
+select {
+    font: inherit;
+}
+
+/* Utilidades */
+.text-white{
+    color: var(--Neutral);
+}
+.text-center{
+    text-align: center;
+}
+.mx-auto{
+    margin-inline: auto;
+}
+.fw-normal {
+    font-weight: 400;
+}
+
+.fw-medium {
+    font-weight: 500;
+}
+
+.fw-bold {
+    font-weight: 700;
+}
+
+.fw-extrabold {
+    font-weight: 700;
+}
+
+/* Mobile container utility class: */
+.container {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+
+/* xs */
+@media (min-width: 475px) {
+    .container {
+        max-width: 475px;
+    }
+}
+
+/* sm */
+@media (min-width: 640px) {
+    .container {
+        max-width: 640px;
+    }
+}
+
+/* md */
+@media (min-width: 768px) {
+    .container {
+        max-width: 768px;
+    }
+}
+
+/* lg */
+@media (min-width: 1024px) {
+    .container {
+        max-width: 1024px;
+    }
+}
+
+/* xl */
+@media (min-width: 1280px) {
+    .container {
+        max-width: 1280px;
+    }
+}
+
+/* 2xl */
+@media (min-width: 1440px) {
+    .container {
+        max-width: 1440px;
+    }
+}
+/* Main hero styles */
+.main-hero{
+    /* En CSS, las imágenes se apilan de adelante hacia atrás. 
+       La primera imagen que declaras es la que queda "arriba" 
+       (más cerca del usuario), y las siguientes se van colocando detrás. 
+    */
+    background-image: 
+        url('/assets/images/pattern-lines.svg'),
+        url('/assets/images/pattern-circle.svg'),
+        url('/assets/images/pattern-squiggly-line-bottom-desktop.svg'),
+        url('/assets/images/pattern-squiggly-line-top.svg'),
+        url('/assets/images/background-desktop.png')
+    ;
+    background-size: cover, 160px, 500px, 400px, cover;
+    background-position: center, 750px 390px, left bottom, right 50px,  center;
+    background-repeat: no-repeat;
+    min-height: 120dvh;
+    padding-top: 2.4rem;
+}
